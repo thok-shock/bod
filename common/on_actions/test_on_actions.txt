@@ -1,0 +1,14 @@
+on_actions = {
+    on_startup = {
+     effect = {
+         GER = {
+
+              country_event = {
+                 id = bod.1
+                 days = 1
+                }
+            }
+
+     }
+    }
+}

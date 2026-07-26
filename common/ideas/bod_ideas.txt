@@ -1,0 +1,82 @@
+ideas = {
+    country = {
+        USA_accept_treaty = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = ARG_civilian_economy_boost
+
+            rule = {
+                can_join_factions = no
+            }
+
+			modifier = {
+				consumer_goods_factor = -0.1
+                
+			}   
+		}
+        GER_handle_resistance = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = ARG_civilian_economy_boost
+
+            modifier = {
+                consumer_goods_factor = 0.1
+                compliance_growth = 0.25
+                resistance_growth = -0.25
+            }
+        }
+        GER_build_fleet = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = ARG_civilian_economy_boost
+
+            modifier = {
+                consumer_goods_factor = 0.1
+                production_speed_dockyard_factor = 0.33
+                industrial_capacity_dockyard = 0.25
+            }
+        }
+
+        GER_extract_resources_idea = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = ARG_civilian_economy_boost
+
+            modifier = {
+                consumer_goods_factor = 0.1
+                local_resources_factor = 0.1
+                nuclear_production_factor = 0.1
+            }
+        }
+
+    }
+}

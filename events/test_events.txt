@@ -1,0 +1,84 @@
+# Test Mod
+
+add_namespace = bod
+add_namespace = bod_news
+
+country_event = {
+    id = bod.1
+
+    title = bod.1.t
+    desc = bod.1.d 
+    picture = GFX_report_event_german_troops
+
+    is_triggered_only = yes
+
+    option = {
+        name = bod.1.a
+        64 = {
+            add_building_construction = {
+            type = industrial_complex
+            level = 10
+            instant_build = yes
+        }
+        }
+        
+    }
+}
+
+country_event = {
+    id = bod.2
+
+    title = bod.2.t
+    desc = bod.2.d 
+    picture = GFX_report_event_german_troops
+
+    is_triggered_only = yes
+
+    option = {
+        name = bod.2.a
+        ai_chance = {
+            factor = 100
+        }
+        remove_from_faction = "USA"
+        white_peace = "GER"
+        white_peace = "JAP"
+        add_political_power = -100
+        add_ideas = {USA_accept_treaty}
+        remove_ideas = {home_of_the_free}
+    }
+    option = {
+        name = bod.2.b
+        add_stability = -0.25
+        add_war_support = -0.1
+    }
+}
+
+news_event = {
+    id = bod_news.1
+
+    title = bod_news.1.t
+    desc = bod_news.1.d
+    picture = GFX_news_event_generic_sign_treaty3
+
+    is_triggered_only = yes
+    major = yes
+
+    option = {
+        name = bod_news.1.a
+    }
+}
+
+news_event = {
+    id = bod_news.2
+
+    title = bod_news.2.t
+    desc = bod_news.2.d 
+    picture = GFX_news_event_generic_sign_treaty3
+
+    is_triggered_only = yes
+    major = yes
+
+    option = {
+        name = bod_news.2.a
+    }
+}
